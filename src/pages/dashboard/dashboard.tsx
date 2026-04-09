@@ -1,4 +1,4 @@
-import { Box, Button, Card, CardContent, Grid, Tab, Tabs, Typography, useMediaQuery } from "@mui/material"
+import { Button, Grid, Typography, useMediaQuery } from "@mui/material"
 import { UseScroll } from "../../hooks/use_scroll";
 import theme from "../../theme/theme";
 import { Verified } from "@mui/icons-material";

@@ -1,8 +1,7 @@
-import { Box, Button, Card, CardContent, Grid, Tab, Tabs, TextField, Typography } from "@mui/material"
+import { Button, Card, CardContent, Grid, Tab, Tabs, TextField, Typography } from "@mui/material"
 import Carousel from "../../components/carousel/carousel"
 import { useEffect, useState } from "react";
 import TabPanel from "../../components/tab/TabPanel";
-import { retry } from "@reduxjs/toolkit/query";
 
 const TopContentDesktop = () => {
     const [activeTab, setActiveTab] = useState(0);
@@ -158,7 +157,7 @@ const TopContentDesktop = () => {
                             >
                                 Top Up & Tagihan
                             </Typography>
-                            <Tabs value={activeTab} onChange={(event, newValue) => setActiveTab(newValue)} variant="scrollable" scrollButtons="auto">
+                            <Tabs value={activeTab} onChange={(_, newValue) => setActiveTab(newValue)} variant="scrollable" scrollButtons="auto">
                                 <Tab label="Pulsa" onClick={() => console.log("Pulsa")} />
                                 <Tab label="Paket Data" onClick={() => console.log("Paket Data")} />
                                 <Tab label="Listrik" onClick={() => console.log("Listrik")} />

@@ -1,4 +1,4 @@
-import { Box, Grid, Link, Tab, Tabs, Typography } from "@mui/material"
+import { Grid, Link, Tab, Tabs, Typography } from "@mui/material"
 import { useState } from "react";
 import TabPanel from "../../tab/TabPanel";
 
@@ -192,7 +192,7 @@ const Footer = () => {
                     sx={{
                         
                     }}>
-                    <Tabs value={tabIndex} onChange={(event, newValue) => setTabIndex(newValue)} variant="scrollable" scrollButtons="auto">
+                    <Tabs value={tabIndex} onChange={(_, newValue) => setTabIndex(newValue)} variant="scrollable" scrollButtons="auto">
                         {tabList.map((tab, index) => (
                             <Tab key={index} label={tab.label} />
                         ))}

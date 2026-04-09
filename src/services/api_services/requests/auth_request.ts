@@ -1,4 +1,3 @@
-import type { Roles } from "../../../types/auth.types";
 import { ApiUrl } from "../api_endpoints"
 
 export interface ILoginPayload {
